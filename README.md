@@ -17,6 +17,7 @@
     </a>
 </p>
 
+This archived checkout separates the [report generator](get_report.py) from the [web application](src). To inspect an existing report, compare the displayed dataset names and counts with its source data before refreshing anything. See the [package scripts](package.json) and [public assets](public).
 
 ## Fetch & Update Dataset
 In the project directory, run:
